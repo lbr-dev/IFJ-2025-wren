@@ -1,0 +1,50 @@
+Neterminály:
+S: Počátek
+N: Neomezený počet nových řádků
+P: Prolog programu
+K: Konec programu
+X: Funkce, getter nebo setter
+P: Neomezený počet parametrů
+P': Neomezený počet parametrů s předcházející čárkou
+B: Blok příkazů
+C: Neomezený počet příkazů
+C': Jeden příkaz
+V: Výraz
+E: Else blok
+
+Pravidla:
+N -> ε
+N -> \n N
+
+P -> N import N string for N Ifj \n N class Program { \n
+K -> } N
+S -> P N C E
+
+P -> ε
+P -> id P'
+P' -> , id P'
+
+X -> ε
+X -> static id ( P ) B \n N X
+X -> static id B \n N X
+X -> static id = ( id ) B \n N X
+
+B -> { \n N C }
+B -> { C' }
+
+C -> ε
+C -> C' C
+
+C' -> ε
+C' -> V \n N
+C' -> if ( V ) B E \n N
+C' -> while ( V ) B \n N
+C' -> for ( id in V ) B \n N
+C' -> return V \n N
+C' -> continue \n N
+C' -> break \n N
+C' -> B \n N
+C' -> var id = V \n N
+
+E -> ε
+E -> else B

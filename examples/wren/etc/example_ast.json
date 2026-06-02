@@ -1,0 +1,37 @@
+{
+  "type": "AST_PROGRAM",
+  "body": {
+    "type": "AST_CLASS_BODY",
+    "functions": [
+      {
+        "type": "AST_FUNC_DECL",
+        "name": "main*0",
+        "params": [],
+        "body": {
+          "type": "AST_BLOCK",
+          "statements": [
+            { "type": "AST_VAR_DECL", "name": "main*0$x" },
+            {
+              "type": "AST_BINARY_OP",
+              "op": "OP_ASSIGN",
+              "left": { "type": "AST_IDENTIFIER", "name": "x" },
+              "right": {
+                "type": "AST_BINARY_OP",
+                "op": "OP_ADD",
+                "left": { "type": "AST_LITERAL_INT", "value": 5 },
+                "right": { "type": "AST_LITERAL_INT", "value": 3 }
+              }
+            },
+            {
+              "type": "AST_CALL_EXPR",
+              "func": "Ifj?write*1",
+              "args": [
+                { "type": "AST_IDENTIFIER", "name": "x" }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

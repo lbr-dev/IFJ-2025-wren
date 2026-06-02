@@ -1,0 +1,82 @@
+# Prerequisites
+*.d
+
+# Object files
+*.o
+*.ko
+*.obj
+*.elf
+
+# Linker output
+*.ilk
+*.map
+*.exp
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects (inc. Windows DLLs)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Kernel Module Compile Results
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+
+# debug information files
+*.dwo
+
+testing
+ifj-compiler
+test_symtable
+test_ast
+expr_sandbox
+
+vgcore*
+
+# IDE files
+.vscode/
+.idea/
+test-scanner
+
+# vystup generator testu
+test_generate
+gen_out.ifjcode
+sandbox.ifjcode
+test_no_sem
+tests/tools/output.ifjcode25
+
+# Výstup převodu dokumentu na PDF
+docs/dokumentace.pdf
+xpacajl00.zip
+g
+.DS_Store
+.mypy_cache

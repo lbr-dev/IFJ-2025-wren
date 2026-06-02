@@ -1,0 +1,23 @@
+V .. Neterminál pro podvýraz
+id .. Terminál - identifikátor, literál nebo typ
+
+V -> V + V
+V -> V - V
+V -> V * V
+V -> V / V
+V -> V .. V
+V -> V ... V
+V -> V >= V
+V -> V > V
+V -> V <= V
+V -> V < V
+V -> V is id
+V -> V != V
+V -> V == V
+V -> id = V
+V -> (V)
+V -> id
+V -> id()
+V -> id(V)
+V -> V, V
+V -> -V

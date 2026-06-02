@@ -1,0 +1,18 @@
+ static getAnswer(arg) {
+        if (arg is Num) {
+            if (arg - 1 > 32 * 84.1 / 2.4) {  
+                Ifj.write(Celkem velke cislo)
+            }
+            arg = arg * 42 
+            var ansStr 
+            ansStr = Ifj.str(arg)    
+            return  + ansStr
+        } else {  
+            Ifj.write(Neplatny argument)
+            return null
+        }
+    }
+
+var myvar
+__global
+if x
